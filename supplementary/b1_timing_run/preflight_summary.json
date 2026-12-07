@@ -1,0 +1,120 @@
+{
+  "status": "passed",
+  "scope": "B1 only, no live biography checks",
+  "checks": [
+    {
+      "check": "stage1 hash private_evaluation/adult_cleaned_with_ids.csv",
+      "pass": true
+    },
+    {
+      "check": "stage1 hash private_evaluation/adult_k2_mapping.csv",
+      "pass": true
+    },
+    {
+      "check": "stage1 hash anonymized/adult_k2.csv",
+      "pass": true
+    },
+    {
+      "check": "stage1 hash private_evaluation/adult_k5_mapping.csv",
+      "pass": true
+    },
+    {
+      "check": "stage1 hash anonymized/adult_k5.csv",
+      "pass": true
+    },
+    {
+      "check": "stage1 hash private_evaluation/adult_k10_mapping.csv",
+      "pass": true
+    },
+    {
+      "check": "stage1 hash anonymized/adult_k10.csv",
+      "pass": true
+    },
+    {
+      "check": "stage1 hash private_evaluation/adult_k25_mapping.csv",
+      "pass": true
+    },
+    {
+      "check": "stage1 hash anonymized/adult_k25.csv",
+      "pass": true
+    },
+    {
+      "check": "stage1 hash private_evaluation/adult_k10_l2_mapping.csv",
+      "pass": true
+    },
+    {
+      "check": "stage1 hash anonymized/adult_k10_l2.csv",
+      "pass": true
+    },
+    {
+      "check": "release mapping adult_k2",
+      "pass": true
+    },
+    {
+      "check": "minimum class size adult_k2",
+      "pass": true
+    },
+    {
+      "check": "clean QI candidate coverage adult_k2",
+      "pass": true
+    },
+    {
+      "check": "release mapping adult_k5",
+      "pass": true
+    },
+    {
+      "check": "minimum class size adult_k5",
+      "pass": true
+    },
+    {
+      "check": "clean QI candidate coverage adult_k5",
+      "pass": true
+    },
+    {
+      "check": "release mapping adult_k10",
+      "pass": true
+    },
+    {
+      "check": "minimum class size adult_k10",
+      "pass": true
+    },
+    {
+      "check": "clean QI candidate coverage adult_k10",
+      "pass": true
+    },
+    {
+      "check": "release mapping adult_k25",
+      "pass": true
+    },
+    {
+      "check": "minimum class size adult_k25",
+      "pass": true
+    },
+    {
+      "check": "clean QI candidate coverage adult_k25",
+      "pass": true
+    },
+    {
+      "check": "release mapping adult_k10_l2",
+      "pass": true
+    },
+    {
+      "check": "minimum class size adult_k10_l2",
+      "pass": true
+    },
+    {
+      "check": "distinct diversity adult_k10_l2",
+      "pass": true
+    },
+    {
+      "check": "clean QI candidate coverage adult_k10_l2",
+      "pass": true
+    }
+  ],
+  "required_files_checked": 39,
+  "inventory_files": 179,
+  "optional_history_missing": [
+    "bio_v2_recovery/recovery_errors.jsonl"
+  ],
+  "note": "Optional error logs may legitimately not exist when no errors occurred. Exact clause audit is not independent human semantic review. Original input ZIP/JAR may be stored separately; retain them. No files from Stages 1 or 2 overwritten."
+}

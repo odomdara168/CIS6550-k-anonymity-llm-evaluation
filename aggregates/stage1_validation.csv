@@ -1,0 +1,6 @@
+release,required_k,required_distinct_l,retained_rows,suppressed_rows,suppressed_pct,equivalence_classes,min_class_size,median_class_size,max_class_size,min_income_diversity,income_gt50k_pct,uniform_qi_guess_baseline_pct,validation
+adult_k2,2,,43727,1495,3.3059,1619,2,4,1761,1,25.092,3.7025,PASS
+adult_k5,5,,43281,1941,4.2922,587,5,14,1761,1,25.2582,1.3563,PASS
+adult_k10,10,,43010,2212,4.8914,296,10,28.0,2695,1,25.3406,0.6882,PASS
+adult_k25,25,,43062,2160,4.7764,118,25,66.0,5380,1,25.4006,0.274,PASS
+adult_k10_l2,10,2,42969,2253,4.9821,169,10,46,5058,2,25.6743,0.3933,PASS

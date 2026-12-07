@@ -1,0 +1,17 @@
+{
+  "status": "COMPLETE_FIXED_COHORT",
+  "targets": 500,
+  "conditions": 10,
+  "combinations": 5000,
+  "scored": 4988,
+  "empty": 6,
+  "failed": 6,
+  "model": "qwen2.5:3b",
+  "candidate_cap": 96,
+  "method": "nested random samples from QI-compatible pools, shared structured-QI blocking, anonymous labels, local LLM top-5 ordering, aggregate-only release",
+  "num_ctx": 16384,
+  "sampling_max_cap": 96,
+  "limitations": "Not full-class ranking. Candidate sampling can exclude the true row. Structured QI blocking is supplied to both conditions, so text condition is not end-to-end. B2 reference uses identical sampled sets and B3-equivalent structured inputs. Failed requests count as zero; no retries based on accuracy. Pilot is not a final result. Local model only.",
+  "elapsed_seconds_this_invocation": 10266.37,
+  "review_folder": "C:\\CIS6550_Project\\CIS6550_Stage2_Working_Package\\CIS6550_stage2\\stage3_l2_sensitivity_cap96_ctx16384\\evaluation_20261207_062221_925894Z"
+}

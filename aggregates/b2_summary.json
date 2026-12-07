@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "targets": 500,
+  "releases": 5,
+  "conditions": 15,
+  "method": "supervised Fellegi-Sunter-style sum of field log likelihood ratios; conditional independence assumption",
+  "calibration_pairs_per_release": 5000,
+  "calibration_seed": 65503002,
+  "evaluation_cohort_excluded_from_calibration": true,
+  "income_used_for_scoring": false,
+  "missing_fields": "ignored; calibration conditional on present",
+  "numeric_noise": "Stage 2 simulation rules; age generalized; hours exact/within 5/other",
+  "ties": "expected top-k under uniform tie-breaking; not observed top-k",
+  "limitations": "Calibration uses labeled benchmark pairs and known synthetic noise model; not a blind real-world attacker. Conditional independence is an approximation. No confidence threshold or repeated attack runs in this step. NumPy implementation, not recordlinkage package.",
+  "numpy": "2.5.1",
+  "script_sha256": "6003c273d958bea33203f156ce03b721e74bd54663dcf2f1a066bae9ec0afa1a",
+  "profile_sha256": "3f86c01864e3d2d56f49291ba4f92e2347f9f7e6c245801e098be31b03a7002d",
+  "elapsed_seconds": 6.753
+}

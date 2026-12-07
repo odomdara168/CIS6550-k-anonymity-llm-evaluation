@@ -1,0 +1,18 @@
+{
+  "status": "COMPLETE",
+  "generated": 500,
+  "expected": 500,
+  "exact_profiles": 316,
+  "exact_attribute_positions": 3799,
+  "attribute_positions": 4000,
+  "correct_present": 3406,
+  "present_attributes": 3607,
+  "omitted": 72,
+  "wrong_value": 129,
+  "invented": 0,
+  "rejected_attempts": 0,
+  "model": "qwen2.5:3b",
+  "linkage_metrics": "aggregate only, full cohort using existing B2 weights",
+  "limitations": "Schema provides public label vocabulary; biographies are constrained; extraction is not retried based on correctness. Local model only. No individual linkage predictions exported. Pilot metrics are not final.",
+  "review_folder": "C:\\CIS6550_Project\\CIS6550_Stage2_Working_Package\\CIS6550_stage2\\stage3_l1_local\\evaluation_20261207_030730_447740Z"
+}

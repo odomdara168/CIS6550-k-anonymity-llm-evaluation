@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "targets": 500,
+  "threshold": 0.9,
+  "confidence_conditions": 20,
+  "conditions_with_acceptances": 10,
+  "cost_methods": 6,
+  "limitations": "Fixed exploratory threshold chosen before inspecting confidence values, not preregistered. Normalized likelihood-ratio mass under uniform single-match prior and conditional-independence approximation; not calibrated probability. B2/B3 share equivalent inputs; L1 inherits classical scores. No L2/L3 model confidence recorded, no cross-model calibrated precision claim. Missing B1/B3 timings remain unavailable. Recorded local inference has zero API fees, but electricity/hardware and hosted costs are not measured. No model calls or individual results exported.",
+  "review_folder": "C:\\CIS6550_Project\\CIS6550_Stage2_Working_Package\\CIS6550_stage2\\stage4_confidence_cost_20261207_163131_332982Z"
+}

@@ -1,0 +1,75 @@
+"""Build paired benchmark-only profiles. No network or LLM calls."""
+import argparse, csv, json, random, hashlib
+from pathlib import Path
+from collections import Counter
+
+FIELDS=['age','sex','race','marital_status','education','native_country','occupation','hours_per_week']
+QIS=FIELDS[:6]
+RELEASES=['adult_k2','adult_k5','adult_k10','adult_k25','adult_k10_l2']
+SEED=65502026
+N=500
+MISSING=0.10
+NUMERIC_NOISE=0.20
+
+def read(p):
+    with p.open(encoding='utf-8', newline='') as f: return list(csv.DictReader(f))
+def write(p, rows, fields):
+    p.parent.mkdir(parents=True,exist_ok=True)
+    with p.open('w',encoding='utf-8',newline='') as f:
+        w=csv.DictWriter(f,fieldnames=fields); w.writeheader(); w.writerows(rows)
+def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
+
+def main():
+    ap=argparse.ArgumentParser(); ap.add_argument('--stage1',type=Path,required=True); ap.add_argument('--out',type=Path,default=Path(__file__).resolve().parents[1]); a=ap.parse_args()
+    s=a.stage1; o=a.out; (o/'results').mkdir(parents=True,exist_ok=True)
+    src=s/'private_evaluation'/'adult_cleaned_with_ids.csv'; originals=read(src); byid={r['record_id']:r for r in originals}; assert len(byid)==len(originals)
+    maps={}; hashes={str(src.relative_to(s)):sha(src)}
+    for name in RELEASES:
+        p=s/'private_evaluation'/f'{name}_mapping.csv'; m=read(p); release=s/'anonymized'/f'{name}.csv'; rr=read(release)
+        assert len(m)==len(rr) and len({x['record_id'] for x in m})==len(m) and sorted(int(x['release_row']) for x in m)==list(range(len(rr)))
+        assert set(x['record_id'] for x in m)<=set(byid)
+        assert list(rr[0])==FIELDS+['income']
+        maps[name]={x['record_id']:int(x['release_row']) for x in m}
+        hashes[str(p.relative_to(s))]=sha(p); hashes[str(release.relative_to(s))]=sha(release)
+    pool=sorted(set.intersection(*(set(m) for m in maps.values())))
+    rng=random.Random(SEED); chosen=rng.sample(pool,N)
+    noise_rng=random.Random(SEED+1)
+    profiles=[]; clean=[]; truth=[]; stats=[]
+    for i,rid in enumerate(chosen,1):
+        r=byid[rid]; tid=f'T{i:04d}'; p={'target_id':tid}; t={'target_id':tid,'record_id':rid,'income':r['income']}
+        for name,m in maps.items(): t[name+'_row']=m[rid]
+        truth.append(t); clean.append({'target_id':tid,**{f:r[f] for f in QIS}})
+        for f in FIELDS:
+            old=r[f]; new=old
+            if noise_rng.random()<MISSING:
+                new=''; state='missing'
+            elif f in ('age','hours_per_week') and noise_rng.random()<NUMERIC_NOISE:
+                offsets=(-3,-2,-1,1,2,3) if f=='age' else (-5,-3,-2,-1,1,2,3,5)
+                low,high=(17,90) if f=='age' else (1,99)
+                options=[int(old)+d for d in offsets if low<=int(old)+d<=high]
+                new=str(noise_rng.choice(options)); state='perturbed'
+            else: state='unchanged'
+            p[f]=new; stats.append({'field':f,'state':state})
+        # Avoid entirely empty or completely uninformative profiles. A random draw
+        # leaving all QIs absent is repaired with one known QI and logged.
+        if not any(p[f] for f in QIS):
+            p['age']=r['age']; next(x for x in stats[-len(FIELDS):] if x['field']=='age')['state']='unchanged'
+        profiles.append(p)
+    write(o/'profiles'/'structured_profiles.csv',profiles,['target_id']+FIELDS)
+    write(o/'private_evaluation'/'ground_truth.csv',truth,['target_id','record_id','income']+[n+'_row' for n in RELEASES])
+    write(o/'private_evaluation'/'clean_qi_control.csv',clean,['target_id']+QIS)
+    counts=Counter((x['field'],x['state']) for x in stats)
+    summary=[{'field':f,**{state:counts[f,state] for state in ['unchanged','missing','perturbed']}} for f in FIELDS]
+    write(o/'results'/'noise_summary.csv',summary,['field','unchanged','missing','perturbed'])
+    assert len(profiles)==len(truth)==N and len({x['record_id'] for x in truth})==N
+    assert all(set(p)==set(['target_id']+FIELDS) for p in profiles)
+    assert all(any(p[f] for f in QIS) for p in profiles)
+    assert all(t[n+'_row']==maps[n][t['record_id']] for t in truth for n in RELEASES)
+    for p,t in zip(profiles,truth):
+        r=byid[t['record_id']]
+        assert all(p[f] in ('',r[f]) for f in FIELDS if f not in ('age','hours_per_week'))
+        for f,delta in [('age',3),('hours_per_week',5)]:
+            assert not p[f] or abs(int(p[f])-int(r[f]))<=delta
+    meta={'seed':SEED,'noise_seed':SEED+1,'targets':N,'common_retained_pool':len(pool),'cleaned_rows':len(originals),'missing_probability':MISSING,'numeric_perturbation_probability_conditional_on_present':NUMERIC_NOISE,'missing_cells':sum(x['missing'] for x in summary),'perturbed_cells':sum(x['perturbed'] for x in summary),'unchanged_cells':sum(x['unchanged'] for x in summary),'profiles_with_any_noise':sum(any(p[f]!=byid[t['record_id']][f] for f in FIELDS) for p,t in zip(profiles,truth)),'source_sha256':hashes,'validation':'passed','biographies':'not yet generated by local LLM'}
+    (o/'results'/'profile_validation.json').write_text(json.dumps(meta,indent=2)+'\n',encoding='utf-8'); print(json.dumps({k:v for k,v in meta.items() if k!='source_sha256'},indent=2))
+if __name__=='__main__': main()

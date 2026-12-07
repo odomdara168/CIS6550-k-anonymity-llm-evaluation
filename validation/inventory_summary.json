@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "files_inventoried": 74,
+  "required_files_missing": [],
+  "integrity_checks_passed": 28,
+  "integrity_checks_failed": [],
+  "checks_skipped": [],
+  "optional_evidence_not_found": [
+    "Stage2/bio_v2_recovery/recovery_errors.jsonl"
+  ],
+  "scope": "Inventory and selected integrity checks only; not a semantic audit or attack experiment."
+}

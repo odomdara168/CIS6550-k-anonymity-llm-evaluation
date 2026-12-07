@@ -1,0 +1,7 @@
+method,scope,targets,combinations,prompt_tokens,output_tokens,measured_seconds,seconds_per_1000_targets,prompt_tokens_per_1000_targets,output_tokens_per_1000_targets,api_fee_cad,timing_basis,limitations
+B1,all recorded conditions,500,,,,,,,,,not recorded,No isolated wall time in supplied summary; do not estimate.
+B2,"5 releases, 3 conditions each",500,7500,,,6.753,13.506,,,,original invocation wall time,"Includes calibration and evaluation; scaling is descriptive, not a forecast."
+B3,generator-aware extraction and reused B2 results,500,,,,,,,,,not recorded,"Extraction runtime unavailable; B2 linkage was reused, not independently timed."
+L1,500 extraction calls reused across releases,500,500,659477,35881,504.0068259,1008.0136518,1318954,71762,0,sum of recorded Ollama total_duration,Excludes unrecorded failed attempts and downstream classical scoring; not wall-clock time.
+L2,all release/profile conditions,500,5000,25718005,206457,10432.056,20864.112,51436010,412914,0,sum of recorded request seconds (including pilot records),Reported tokens may omit unsuccessful requests; excludes non-request overhead. No hosted API fee; power/hardware costs unmeasured.
+L3,all release/profile conditions and profile-only controls,500,6000,1074346,68293,1207.837,2415.674,2148692,136586,0,sum of recorded request seconds (including pilot records),Reported tokens may omit unsuccessful requests; excludes non-request overhead. No hosted API fee; power/hardware costs unmeasured.

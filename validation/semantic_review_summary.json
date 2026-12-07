@@ -1,0 +1,9 @@
+{
+  "sample_size": 30,
+  "pass": 25,
+  "ambiguous": 5,
+  "fail": 0,
+  "review": "Researcher reviewed the sampled biographies; AI-assisted cross-check and recording of agreed classifications.",
+  "ambiguity": "Wording does not explicitly establish current marital status.",
+  "scope": "Sample review only. Original generation summary predates this review. No individual profiles included."
+}

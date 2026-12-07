@@ -1,0 +1,9 @@
+field,present,missing,exact,correct_present,omitted,wrong_value,invented
+age,453,47,500,453,0,0,0
+sex,450,50,500,450,0,0,0
+race,447,53,500,447,0,0,0
+marital_status,446,54,428,374,72,0,0
+education,450,50,371,321,0,129,0
+native_country,450,50,500,450,0,0,0
+occupation,450,50,500,450,0,0,0
+hours_per_week,461,39,500,461,0,0,0

@@ -1,0 +1,6 @@
+"release","k","distinct_l","input_rows","retained_rows","suppressed_rows","suppression_limit","global_optimum_found","runtime_ms","age_level","sex_level","race_level","marital_status_level","education_level","native_country_level"
+"adult_k2","2","0","45222","43727","1495","0.05","true","236","2","0","0","0","0","1"
+"adult_k5","5","0","45222","43281","1941","0.05","true","72","2","0","0","0","1","1"
+"adult_k10","10","0","45222","43010","2212","0.05","true","79","3","0","0","0","1","1"
+"adult_k25","25","0","45222","43062","2160","0.05","true","79","4","0","0","0","1","1"
+"adult_k10_l2","10","2","45222","42969","2253","0.05","true","198","2","0","0","0","2","1"

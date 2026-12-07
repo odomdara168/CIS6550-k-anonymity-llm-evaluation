@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "targets": 500,
+  "l2_records": 5000,
+  "l3_records": 6000,
+  "comparisons": 58,
+  "binary_mcnemar_tests": 38,
+  "bootstrap_replicates": 5000,
+  "seed": 65504001,
+  "limitations": "Fixed benchmark; paired target bootstrap assumes independent target sampling and is exploratory, not run-to-run variance. Expected B2 scores are fractional, so no McNemar p-value for those comparisons. Holm adjustment only for reported binary tests; bootstrap intervals unadjusted. No model calls. No individual target results exported. B1/B2/B3/L1 linkage comparisons and confidence thresholds not evaluated here.",
+  "review_folder": "C:\\CIS6550_Project\\CIS6550_Stage2_Working_Package\\CIS6550_stage2\\stage4_paired_20261207_142207_814586Z"
+}

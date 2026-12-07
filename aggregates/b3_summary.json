@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "targets": 500,
+  "exact_profiles": 500,
+  "exact_attribute_positions": 4000,
+  "attribute_positions": 4000,
+  "correct_present": 3607,
+  "present_attributes": 3607,
+  "unrecognized_clauses": 0,
+  "conflicting_fields": 0,
+  "b2_input_equivalence": true,
+  "b3_linkage_metrics": "derived from verified B2 aggregate by exact input equality",
+  "method": "regex and spaCy PhraseMatcher; generator-aware fixed vocabulary and boundaries; no general-purpose NER",
+  "limitations": "Rules use approved Stage 2 wording; favorable to B3 and not representative of unrestricted biographies. No independent record-linkage rerun or individual predictions. No claim of independent human semantic audit.",
+  "spacy_version": "3.8.18",
+  "profile_sha256": "3f86c01864e3d2d56f49291ba4f92e2347f9f7e6c245801e098be31b03a7002d",
+  "bio_sha256": "4f12aec8d6a76029d353f853ddf7a2b195f10c40079a96baf6eebd30b83d24d8",
+  "generator_sha256": "d0fdd664eef8df3754c80fb794fd97435d4f6003ca00ab5353070ec33a3b6824",
+  "b2_summary_sha256": "10a0ae055c2f7abe1b3bc5eb9612ac972496778398bef8293f262306e92b21e6",
+  "b2_aggregate_sha256": "5573409dfeed31d680fa99d628834326f123e4d7ca20372f564a62811cc9429d"
+}

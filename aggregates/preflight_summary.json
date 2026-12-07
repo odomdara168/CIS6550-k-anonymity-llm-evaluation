@@ -1,0 +1,168 @@
+{
+  "status": "passed",
+  "scope": "full preflight plus B1",
+  "checks": [
+    {
+      "check": "stage1 hash private_evaluation/adult_cleaned_with_ids.csv",
+      "pass": true
+    },
+    {
+      "check": "stage1 hash private_evaluation/adult_k2_mapping.csv",
+      "pass": true
+    },
+    {
+      "check": "stage1 hash anonymized/adult_k2.csv",
+      "pass": true
+    },
+    {
+      "check": "stage1 hash private_evaluation/adult_k5_mapping.csv",
+      "pass": true
+    },
+    {
+      "check": "stage1 hash anonymized/adult_k5.csv",
+      "pass": true
+    },
+    {
+      "check": "stage1 hash private_evaluation/adult_k10_mapping.csv",
+      "pass": true
+    },
+    {
+      "check": "stage1 hash anonymized/adult_k10.csv",
+      "pass": true
+    },
+    {
+      "check": "stage1 hash private_evaluation/adult_k25_mapping.csv",
+      "pass": true
+    },
+    {
+      "check": "stage1 hash anonymized/adult_k25.csv",
+      "pass": true
+    },
+    {
+      "check": "stage1 hash private_evaluation/adult_k10_l2_mapping.csv",
+      "pass": true
+    },
+    {
+      "check": "stage1 hash anonymized/adult_k10_l2.csv",
+      "pass": true
+    },
+    {
+      "check": "structured profiles hash",
+      "pass": true
+    },
+    {
+      "check": "V2 script hash",
+      "pass": true
+    },
+    {
+      "check": "recovery script hash",
+      "pass": true
+    },
+    {
+      "check": "original checkpoint preserved",
+      "pass": true
+    },
+    {
+      "check": "original metadata preserved",
+      "pass": true
+    },
+    {
+      "check": "same model digest",
+      "pass": true
+    },
+    {
+      "check": "completed generation",
+      "pass": true
+    },
+    {
+      "check": "493 original and 7 recovered",
+      "pass": true
+    },
+    {
+      "check": "all final biographies match checkpoints and audit",
+      "pass": true
+    },
+    {
+      "check": "audit fields match structured data",
+      "pass": true
+    },
+    {
+      "check": "provenance matches original/recovery partitions",
+      "pass": true
+    },
+    {
+      "check": "all 500 exact approved-clause checks and renders",
+      "pass": true
+    },
+    {
+      "check": "release mapping adult_k2",
+      "pass": true
+    },
+    {
+      "check": "minimum class size adult_k2",
+      "pass": true
+    },
+    {
+      "check": "clean QI candidate coverage adult_k2",
+      "pass": true
+    },
+    {
+      "check": "release mapping adult_k5",
+      "pass": true
+    },
+    {
+      "check": "minimum class size adult_k5",
+      "pass": true
+    },
+    {
+      "check": "clean QI candidate coverage adult_k5",
+      "pass": true
+    },
+    {
+      "check": "release mapping adult_k10",
+      "pass": true
+    },
+    {
+      "check": "minimum class size adult_k10",
+      "pass": true
+    },
+    {
+      "check": "clean QI candidate coverage adult_k10",
+      "pass": true
+    },
+    {
+      "check": "release mapping adult_k25",
+      "pass": true
+    },
+    {
+      "check": "minimum class size adult_k25",
+      "pass": true
+    },
+    {
+      "check": "clean QI candidate coverage adult_k25",
+      "pass": true
+    },
+    {
+      "check": "release mapping adult_k10_l2",
+      "pass": true
+    },
+    {
+      "check": "minimum class size adult_k10_l2",
+      "pass": true
+    },
+    {
+      "check": "distinct diversity adult_k10_l2",
+      "pass": true
+    },
+    {
+      "check": "clean QI candidate coverage adult_k10_l2",
+      "pass": true
+    }
+  ],
+  "required_files_checked": 52,
+  "inventory_files": 69,
+  "optional_history_missing": [
+    "bio_v2_recovery/recovery_errors.jsonl"
+  ],
+  "note": "Optional error logs may legitimately not exist when no errors occurred. Exact clause audit is not independent human semantic review. Original input ZIP/JAR may be stored separately; retain them. No files from Stages 1 or 2 overwritten."
+}

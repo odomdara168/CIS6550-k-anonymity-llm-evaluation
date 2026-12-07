@@ -1,0 +1,3 @@
+method,targets,wall_seconds,normalized_seconds_per_1000,timing_basis,limitations
+B1,500,2.2226474,4.4452948,PowerShell Measure-Command,Includes process and validation overhead; B1-only run.
+B3,500,1.4465271,2.8930542,PowerShell Measure-Command,Includes extraction and validation; reuses B2 linkage metrics.

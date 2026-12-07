@@ -1,0 +1,33 @@
+{
+  "sources": {
+    "adult.data": {
+      "raw": 32561,
+      "retained": 30162,
+      "excluded": 2399
+    },
+    "adult.test": {
+      "raw": 16281,
+      "retained": 15060,
+      "excluded": 1221
+    }
+  },
+  "retained": 45222,
+  "missing_field_counts_nonexclusive": {
+    "native_country": 857,
+    "occupation": 2809
+  },
+  "duplicates_retained": true,
+  "qi": [
+    "age",
+    "sex",
+    "race",
+    "marital_status",
+    "education",
+    "native_country"
+  ],
+  "sensitive": "income",
+  "retained_non_qi": [
+    "occupation",
+    "hours_per_week"
+  ]
+}

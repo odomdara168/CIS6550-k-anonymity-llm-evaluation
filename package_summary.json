@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "copied_files": 84,
+  "files_including_manifest_and_summary": 94,
+  "original_input_hashes_verified": 2,
+  "figure_inputs_verified": 6,
+  "review_counts": {
+    "AMBIGUOUS": 5,
+    "PASS": 25
+  },
+  "aggregate_row_count_checks": 11,
+  "model_calls": 0,
+  "original_files_modified": 0,
+  "scope": "Review package only; no private row-level evidence. Full reproduction requires original local working directories or regenerated data and checkpoints."
+}

@@ -1,0 +1,16 @@
+10th,Below-high-school,*
+11th,Below-high-school,*
+12th,Below-high-school,*
+1st-4th,Below-high-school,*
+5th-6th,Below-high-school,*
+7th-8th,Below-high-school,*
+9th,Below-high-school,*
+Assoc-acdm,Some-postsecondary,*
+Assoc-voc,Some-postsecondary,*
+Bachelors,University-degree,*
+Doctorate,University-degree,*
+HS-grad,High-school,*
+Masters,University-degree,*
+Preschool,Below-high-school,*
+Prof-school,University-degree,*
+Some-college,Some-postsecondary,*

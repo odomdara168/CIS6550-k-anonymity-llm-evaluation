@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "checks_passed": 709,
+  "fresh_checkpoint_counts": {
+    "l1": [
+      30,
+      30
+    ],
+    "l2": [
+      300,
+      300
+    ],
+    "l3": [
+      360,
+      360
+    ]
+  },
+  "metrics_recalculated": 69,
+  "model_calls": 0,
+  "files_written": 0,
+  "source": "Researcher-provided console output from verify_stage4_repeatability.py; not rerun by this builder."
+}

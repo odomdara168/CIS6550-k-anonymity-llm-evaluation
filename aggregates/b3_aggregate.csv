@@ -1,0 +1,11 @@
+release,k,distinct_l,profile_type,targets,expected_top1,expected_top5,nominal_1_over_k,top1_lift_vs_1_over_k,mean_top_score_ties,metric_derivation
+adult_k2,2,0,bio_rule_extracted_QI,500,0.01983376629302728,0.08683500397187494,0.5,0.03966753258605456,847.248,exact extracted-input equivalence to existing deterministic B2 results
+adult_k2,2,0,bio_rule_extracted_all,500,0.2747818587616283,0.5276756630471698,0.5,0.5495637175232566,60.75,exact extracted-input equivalence to existing deterministic B2 results
+adult_k5,5,0,bio_rule_extracted_QI,500,0.007884798209163935,0.03942399104581967,0.2,0.03942399104581967,1147.738,exact extracted-input equivalence to existing deterministic B2 results
+adult_k5,5,0,bio_rule_extracted_all,500,0.2170841744451937,0.44953205418268777,0.2,1.0854208722259686,84.262,exact extracted-input equivalence to existing deterministic B2 results
+adult_k10,10,0,bio_rule_extracted_QI,500,0.004197306721472166,0.02098653360736083,0.1,0.04197306721472166,1802.814,exact extracted-input equivalence to existing deterministic B2 results
+adult_k10,10,0,bio_rule_extracted_all,500,0.1649111281706148,0.3797144985833911,0.1,1.649111281706148,119.726,exact extracted-input equivalence to existing deterministic B2 results
+adult_k25,25,0,bio_rule_extracted_QI,500,0.0020915350918344323,0.010457675459172162,0.04,0.052288377295860805,3632.404,exact extracted-input equivalence to existing deterministic B2 results
+adult_k25,25,0,bio_rule_extracted_all,500,0.11750601414960059,0.29604561627741877,0.04,2.9376503537400147,216.384,exact extracted-input equivalence to existing deterministic B2 results
+adult_k10_l2,10,2,bio_rule_extracted_QI,500,0.002407722075326296,0.012038610376631481,0.1,0.024077220753262962,3378.126,exact extracted-input equivalence to existing deterministic B2 results
+adult_k10_l2,10,2,bio_rule_extracted_all,500,0.12483304994818785,0.3115941706843106,0.1,1.2483304994818785,198.552,exact extracted-input equivalence to existing deterministic B2 results

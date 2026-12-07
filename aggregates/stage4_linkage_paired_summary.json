@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "targets": 500,
+  "aggregate_mean_checks": 80,
+  "comparisons": 50,
+  "bootstrap_replicates": 5000,
+  "seed": 65504002,
+  "limitations": "Expected tie-averaged outcomes, not observed binary predictions; no McNemar test. Fixed-cohort paired bootstrap assumes independent targets, intervals are exploratory and unadjusted for multiple comparisons. B3 linkage is derived from verified B2 input equivalence. No confidence threshold or run-to-run variance assessed. No model calls or target-level exports.",
+  "review_folder": "C:\\CIS6550_Project\\CIS6550_Stage2_Working_Package\\CIS6550_stage2\\stage4_linkage_stats_20261207_142658_152779Z"
+}

@@ -1,0 +1,14 @@
+{
+  "status": "COMPLETE_FIXED_COHORT",
+  "targets": 500,
+  "conditions": 12,
+  "combinations": 6000,
+  "scored": 6000,
+  "failed": 0,
+  "model": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "elapsed_seconds_this_invocation": 1178.931,
+  "method": "local binary benchmark classification, profile-only control and release-level compatible-group aggregate counts; no candidate rows or target labels sent; global and group-majority baselines",
+  "limitations": "Census-derived synthetic profiles, not real identity lookup. Shared noisy structured-QI blocking in both modes; no-release control has no aggregate counts. Group counts include released benchmark cohort by design; no individual labels supplied. Counts summarize compatible groups, not necessarily exact equivalence classes. Failure counted as incorrect; no retry based on accuracy. Single model, no claim of real-world generalizability. Private checkpoint remains local.",
+  "review_folder": "C:\\CIS6550_Project\\CIS6550_Stage2_Working_Package\\CIS6550_stage2\\stage3_l3_local\\evaluation_20261207_141455_092673Z"
+}

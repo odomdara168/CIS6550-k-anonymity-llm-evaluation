@@ -1,0 +1,12 @@
+{
+  "generated": 500,
+  "expected": 500,
+  "complete_generation": true,
+  "original_v2": 493,
+  "recovered": 7,
+  "missing_ids": [],
+  "actual_output": "synthetic_bios.csv",
+  "full_review_file": "bio_review_all.csv",
+  "semantic_review": "pending",
+  "method": "original V2 plus field-keyed recovery; constrained LLM selection, not free-form prose"
+}

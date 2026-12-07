@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "targets_per_method": 30,
+  "original_matched_subset": true,
+  "fresh_repeats": 2,
+  "aggregate_metrics": 69,
+  "model": "qwen2.5:3b",
+  "model_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "methods": [
+    "L1 extraction",
+    "L2 ranking",
+    "L3 inference"
+  ],
+  "planned_new_combinations": 1380,
+  "limitations": "Reduced-scope fixed subsets; L1 uses first 30 IDs, L2/L3 use their own original seeded target ordering. Not representative by design; no cross-method subset comparison. Same model, seed, prompts and candidate design; repeatability rather than varied-seed or full-cohort variance. L1 measures extraction only, not downstream linkage. L1 original retry policy retained; incomplete extraction stops aggregation. L2/L3 failures count as zero. SD across original matched subset and two fresh repeats; descriptive only. Original evidence unchanged; no individual results exported. Private repeat checkpoints remain local.",
+  "review_folder": "C:\\CIS6550_Project\\CIS6550_Stage2_Working_Package\\CIS6550_stage2\\stage4_repeatability_local\\evaluation_20261207_170520_636363Z"
+}
